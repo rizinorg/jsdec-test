@@ -1,1622 +1,349 @@
 {
-    "aflj":
-    [
-        {
-            "callrefs":
-            [
-                {
-                    "addr": 4118,
-                    "at": 4114,
-                    "type": "J"
-                }
-            ],
-            "calltype": "amd64",
-            "cc": 2,
-            "codexrefs":
-            [
-                {
-                    "addr": 4476,
-                    "at": 4096,
-                    "type": "C"
-                },
-                {
-                    "addr": 4114,
-                    "at": 4118,
-                    "type": "J"
-                }
-            ],
-            "cost": 13,
-            "datarefs":
-            [
-                16360
-            ],
-            "dataxrefs":
-            [],
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 1,
-            "edges": 3,
-            "indegree": 2,
-            "maxbound": "4123",
-            "minbound": "4096",
-            "name": "sym._init",
-            "nargs": 0,
-            "nbbs": 3,
-            "nlocals": 0,
-            "offset": 4096,
-            "outdegree": 0,
-            "range": "27",
-            "realsz": 27,
-            "size": 27,
-            "type": "sym"
-        },
-        {
-            "callrefs":
-            [
-                {
-                    "addr": 16352,
-                    "at": 4168,
-                    "type": "C"
-                }
-            ],
-            "calltype": "amd64",
-            "cc": 1,
-            "cost": 18,
-            "datarefs":
-            [
-                4544,
-                4432,
-                4377
-            ],
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 1,
-            "edges": 0,
-            "indegree": 0,
-            "maxbound": "4175",
-            "minbound": "4128",
-            "name": "entry0",
-            "nargs": 1,
-            "nbbs": 1,
-            "nlocals": 0,
-            "offset": 4128,
-            "outdegree": 1,
-            "range": "47",
-            "realsz": 47,
-            "size": 47,
-            "type": "fcn"
-        },
-        {
-            "callrefs":
-            [
-                {
-                    "addr": 4216,
-                    "at": 4193,
-                    "type": "J"
-                },
-                {
-                    "addr": 4216,
-                    "at": 4205,
-                    "type": "J"
-                }
-            ],
-            "calltype": "amd64",
-            "cc": -1,
-            "codexrefs":
-            [
-                {
-                    "addr": 4328,
-                    "at": 4176,
-                    "type": "C"
-                }
-            ],
-            "cost": 11,
-            "datarefs":
-            [
-                16424,
-                16424,
-                16344
-            ],
-            "dataxrefs":
-            [],
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 1,
-            "edges": 2,
-            "indegree": 1,
-            "maxbound": "4209",
-            "minbound": "4176",
-            "name": "sym.deregister_tm_clones",
-            "nargs": 0,
-            "nbbs": 3,
-            "nlocals": 0,
-            "offset": 4176,
-            "outdegree": 0,
-            "range": "33",
-            "realsz": 33,
-            "size": 33,
-            "type": "sym"
-        },
-        {
-            "callrefs":
-            [
-                {
-                    "addr": 4280,
-                    "at": 4258,
-                    "type": "J"
-                },
-                {
-                    "addr": 4280,
-                    "at": 4270,
-                    "type": "J"
-                }
-            ],
-            "calltype": "amd64",
-            "cc": -1,
-            "codexrefs":
-            [
-                {
-                    "addr": 4372,
-                    "at": 4224,
-                    "type": "J"
-                }
-            ],
-            "cost": 16,
-            "datarefs":
-            [
-                16424,
-                16424,
-                16368
-            ],
-            "dataxrefs":
-            [],
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 1,
-            "edges": 2,
-            "indegree": 1,
-            "maxbound": "4274",
-            "minbound": "4224",
-            "name": "sym.register_tm_clones",
-            "nargs": 0,
-            "nbbs": 3,
-            "nlocals": 0,
-            "offset": 4224,
-            "outdegree": 0,
-            "range": "50",
-            "realsz": 50,
-            "size": 50,
-            "type": "sym"
-        },
-        {
-            "callrefs":
-            [
-                {
-                    "addr": 4352,
-                    "at": 4299,
-                    "type": "J"
-                },
-                {
-                    "addr": 4328,
-                    "at": 4313,
-                    "type": "J"
-                },
-                {
-                    "addr": 16376,
-                    "at": 4322,
-                    "type": "C"
-                },
-                {
-                    "addr": 4176,
-                    "at": 4328,
-                    "type": "C"
-                }
-            ],
-            "calltype": "amd64",
-            "cc": 2,
-            "codexrefs":
-            [
-                {
-                    "addr": 4313,
-                    "at": 4328,
-                    "type": "J"
-                },
-                {
-                    "addr": 4299,
-                    "at": 4352,
-                    "type": "J"
-                }
-            ],
-            "cost": 26,
-            "datarefs":
-            [
-                16416,
-                16424
-            ],
-            "dataxrefs":
-            [],
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 2,
-            "edges": 5,
-            "indegree": 2,
-            "maxbound": "4353",
-            "minbound": "4288",
-            "name": "sym.__do_global_dtors_aux",
-            "nargs": 0,
-            "nbbs": 5,
-            "nlocals": 0,
-            "offset": 4288,
-            "outdegree": 2,
-            "range": "65",
-            "realsz": 55,
-            "size": 65,
-            "type": "sym"
-        },
-        {
-            "callrefs":
-            [
-                {
-                    "addr": 4224,
-                    "at": 4372,
-                    "type": "J"
-                }
-            ],
-            "calltype": "amd64",
-            "cc": 2,
-            "cost": 3,
-            "datarefs":
-            [],
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 0,
-            "edges": 1,
-            "indegree": 0,
-            "maxbound": "4377",
-            "minbound": "4368",
-            "name": "entry1.init",
-            "nargs": 0,
-            "nbbs": 1,
-            "nlocals": 0,
-            "offset": 4368,
-            "outdegree": 0,
-            "range": "9",
-            "realsz": 9,
-            "size": 9,
-            "type": "fcn"
-        },
-        {
-            "callrefs":
-            [
-                {
-                    "addr": 4411,
-                    "at": 4395,
-                    "type": "J"
-                },
-                {
-                    "addr": 4407,
-                    "at": 4401,
-                    "type": "J"
-                },
-                {
-                    "addr": 4397,
-                    "at": 4418,
-                    "type": "J"
-                }
-            ],
-            "calltype": "amd64",
-            "cc": 3,
-            "codexrefs":
-            [
-                {
-                    "addr": 4418,
-                    "at": 4397,
-                    "type": "J"
-                },
-                {
-                    "addr": 4401,
-                    "at": 4407,
-                    "type": "J"
-                },
-                {
-                    "addr": 4395,
-                    "at": 4411,
-                    "type": "J"
-                }
-            ],
-            "cost": 21,
-            "datarefs":
-            [
-                15,
-                143
-            ],
-            "dataxrefs":
-            [
-                4161
-            ],
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 1,
-            "edges": 7,
-            "indegree": 3,
-            "maxbound": "4427",
-            "minbound": "4377",
-            "name": "main",
-            "nargs": 2,
-            "nbbs": 6,
-            "nlocals": 3,
-            "offset": 4377,
-            "outdegree": 0,
-            "range": "50",
-            "realsz": 50,
-            "size": 50,
-            "type": "sym"
-        },
-        {
-            "callrefs":
-            [
-                {
-                    "addr": 4096,
-                    "at": 4476,
-                    "type": "C"
-                },
-                {
-                    "addr": 4518,
-                    "at": 4486,
-                    "type": "J"
-                },
-                {
-                    "addr": 0,
-                    "at": 4505,
-                    "type": "C"
-                },
-                {
-                    "addr": 4496,
-                    "at": 4516,
-                    "type": "J"
-                }
-            ],
-            "calltype": "amd64",
-            "cc": 3,
-            "codexrefs":
-            [
-                {
-                    "addr": 4516,
-                    "at": 4496,
-                    "type": "J"
-                },
-                {
-                    "addr": 4486,
-                    "at": 4518,
-                    "type": "J"
-                }
-            ],
-            "cost": 49,
-            "datarefs":
-            [
-                15912,
-                15920
-            ],
-            "dataxrefs":
-            [
-                4154
-            ],
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 1,
-            "edges": 5,
-            "indegree": 2,
-            "maxbound": "4533",
-            "minbound": "4432",
-            "name": "sym.__libc_csu_init",
-            "nargs": 3,
-            "nbbs": 4,
-            "nlocals": 0,
-            "offset": 4432,
-            "outdegree": 2,
-            "range": "101",
-            "realsz": 101,
-            "size": 101,
-            "type": "sym"
-        },
-        {
-            "calltype": "amd64",
-            "cc": 1,
-            "codexrefs":
-            [],
-            "cost": 4,
-            "dataxrefs":
-            [
-                4147
-            ],
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 1,
-            "edges": 0,
-            "indegree": 0,
-            "maxbound": "4549",
-            "minbound": "4544",
-            "name": "sym.__libc_csu_fini",
-            "nargs": 0,
-            "nbbs": 1,
-            "nlocals": 0,
-            "offset": 4544,
-            "outdegree": 0,
-            "range": "5",
-            "realsz": 5,
-            "size": 5,
-            "type": "sym"
-        },
-        {
-            "calltype": "amd64",
-            "cc": 1,
-            "cost": 6,
-            "diff": "NEW",
-            "difftype": "new",
-            "ebbs": 1,
-            "edges": 0,
-            "indegree": 0,
-            "maxbound": "4565",
-            "minbound": "4552",
-            "name": "sym._fini",
-            "nargs": 0,
-            "nbbs": 1,
-            "nlocals": 0,
-            "offset": 4552,
-            "outdegree": 0,
-            "range": "13",
-            "realsz": 13,
-            "size": 13,
-            "type": "sym"
-        }
-    ],
-    "afvj":
-    {
-        "reg":
-        [
+    "name": "issue_1534265045482",
+    "arch": "x86",
+    "bits": 64,
+    "graph": {
+        "name": "main",
+        "blocks": [
             {
-                "arg": true,
-                "name": "argc",
-                "storage":
-                {
-                    "reg": "rdi",
-                    "type": "reg"
-                },
-                "type": "int"
+                "jump": 4411,
+                "ops": [
+                    {
+                        "offset": 4377,
+                        "opcode": "push rbp",
+                        "disasm": "push rbp",
+                        "xrefs": [
+                            {
+                                "addr": 4161,
+                                "type": "DATA"
+                            }
+                        ]
+                    },
+                    {
+                        "offset": 4378,
+                        "opcode": "mov rbp, rsp",
+                        "disasm": "mov rbp, rsp"
+                    },
+                    {
+                        "offset": 4381,
+                        "opcode": "mov dword [rbp - 0x14], edi",
+                        "disasm": "mov dword [local_14h], edi"
+                    },
+                    {
+                        "offset": 4384,
+                        "opcode": "mov qword [rbp - 0x20], rsi",
+                        "disasm": "mov qword [local_20h], rsi"
+                    },
+                    {
+                        "offset": 4388,
+                        "opcode": "mov dword [rbp - 4], 0",
+                        "disasm": "mov dword [local_4h], 0"
+                    },
+                    {
+                        "offset": 4395,
+                        "opcode": "jmp 0x113b",
+                        "disasm": "jmp 0x113b",
+                        "jump": 4411
+                    }
+                ]
             },
             {
-                "arg": true,
-                "name": "argv",
-                "storage":
-                {
-                    "reg": "rsi",
-                    "type": "reg"
-                },
-                "type": "char **"
-            }
-        ],
-        "stack":
-        [
-            {
-                "arg": false,
-                "name": "local_20h",
-                "storage":
-                {
-                    "stack_off": -32,
-                    "type": "stack"
-                },
-                "type": "char **"
+                "jump": 4407,
+                "ops": [
+                    {
+                        "offset": 4397,
+                        "opcode": "cmp dword [rbp - 4], 0xf",
+                        "disasm": "cmp dword [local_4h], 0xf",
+                        "ptr": 15,
+                        "xrefs": [
+                            {
+                                "addr": 4418,
+                                "type": "CODE"
+                            }
+                        ]
+                    },
+                    {
+                        "offset": 4401,
+                        "opcode": "jg 0x1137",
+                        "disasm": "jg 0x1137",
+                        "jump": 4407
+                    }
+                ]
             },
             {
-                "arg": false,
-                "name": "local_14h",
-                "storage":
-                {
-                    "stack_off": -20,
-                    "type": "stack"
-                },
-                "type": "int"
+                "jump": 4407,
+                "ops": [
+                    {
+                        "offset": 4403,
+                        "opcode": "add dword [rbp - 4], 0x50",
+                        "disasm": "add dword [local_4h], 0x50"
+                    }
+                ]
             },
             {
-                "arg": false,
-                "name": "local_4h",
-                "storage":
-                {
-                    "stack_off": -4,
-                    "type": "stack"
-                },
-                "type": "signed int"
+                "jump": 4411,
+                "ops": [
+                    {
+                        "offset": 4407,
+                        "opcode": "add dword [rbp - 4], 0x10",
+                        "disasm": "add dword [local_4h], 0x10",
+                        "xrefs": [
+                            {
+                                "addr": 4401,
+                                "type": "CODE"
+                            }
+                        ]
+                    }
+                ]
+            },
+            {
+                "jump": 4397,
+                "ops": [
+                    {
+                        "offset": 4411,
+                        "opcode": "cmp dword [rbp - 4], 0x8f",
+                        "disasm": "cmp dword [local_4h], 0x8f",
+                        "ptr": 143,
+                        "xrefs": [
+                            {
+                                "addr": 4395,
+                                "type": "CODE"
+                            }
+                        ]
+                    },
+                    {
+                        "offset": 4418,
+                        "opcode": "jle 0x112d",
+                        "disasm": "jle 0x112d",
+                        "jump": 4397
+                    }
+                ]
+            },
+            {
+                "ops": [
+                    {
+                        "offset": 4420,
+                        "opcode": "mov eax, 0",
+                        "disasm": "mov eax, 0"
+                    },
+                    {
+                        "offset": 4425,
+                        "opcode": "pop rbp",
+                        "disasm": "pop rbp"
+                    },
+                    {
+                        "offset": 4426,
+                        "opcode": "ret",
+                        "disasm": "ret"
+                    }
+                ]
             }
         ]
     },
-    "agj":
-    [
+    "symbols": [
         {
-            "blocks":
-            [
-                {
-                    "jump": 4411,
-                    "offset": 4377,
-                    "ops":
-                    [
-                        {
-                            "bytes": "55",
-                            "disasm": "push rbp",
-                            "esil": "rbp,8,rsp,-=,rsp,=[8]",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4426,
-                            "flags":
-                            [
-                                "main",
-                                "sym.main"
-                            ],
-                            "offset": 4377,
-                            "opcode": "push rbp",
-                            "refptr": false,
-                            "size": 1,
-                            "type": "upush",
-                            "type2_num": 0,
-                            "type_num": 12,
-                            "xrefs":
-                            [
-                                {
-                                    "addr": 4161,
-                                    "type": "DATA"
-                                }
-                            ]
-                        },
-                        {
-                            "bytes": "4889e5",
-                            "disasm": "mov rbp, rsp",
-                            "esil": "rsp,rbp,=",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4424,
-                            "offset": 4378,
-                            "opcode": "mov rbp, rsp",
-                            "refptr": false,
-                            "size": 3,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "897dec",
-                            "disasm": "mov dword [local_14h], edi",
-                            "esil": "edi,0x14,rbp,-,=[4]",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4424,
-                            "offset": 4381,
-                            "opcode": "mov dword [rbp - 0x14], edi",
-                            "ptr": -20,
-                            "refptr": true,
-                            "size": 3,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 268435465
-                        },
-                        {
-                            "bytes": "488975e0",
-                            "disasm": "mov qword [local_20h], rsi",
-                            "esil": "rsi,0x20,rbp,-,=[8]",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4423,
-                            "offset": 4384,
-                            "opcode": "mov qword [rbp - 0x20], rsi",
-                            "ptr": -32,
-                            "refptr": true,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 268435465
-                        },
-                        {
-                            "bytes": "c745fc00000000",
-                            "disasm": "mov dword [local_4h], 0",
-                            "esil": "0,0x4,rbp,-,=[4]",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4420,
-                            "offset": 4388,
-                            "opcode": "mov dword [rbp - 4], 0",
-                            "ptr": -4,
-                            "refptr": true,
-                            "size": 7,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 268435465,
-                            "val": 0
-                        },
-                        {
-                            "bytes": "eb0e",
-                            "disasm": "jmp 0x113b",
-                            "esil": "0x113b,rip,=",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4425,
-                            "jump": 4411,
-                            "offset": 4395,
-                            "opcode": "jmp 0x113b",
-                            "refptr": false,
-                            "size": 2,
-                            "type": "jmp",
-                            "type2_num": 0,
-                            "type_num": 1
-                        }
-                    ],
-                    "size": 20,
-                    "trace":
-                    {
-                        "count": 6,
-                        "times": 1
-                    }
-                },
-                {
-                    "fail": 4403,
-                    "jump": 4407,
-                    "offset": 4397,
-                    "ops":
-                    [
-                        {
-                            "bytes": "837dfc0f",
-                            "disasm": "cmp dword [local_4h], 0xf",
-                            "esil": "15,0x4,rbp,-,[4],==,$z,zf,=,$b32,cf,=,$p,pf,=,$s,sf,=,$o,of,=",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4423,
-                            "offset": 4397,
-                            "opcode": "cmp dword [rbp - 4], 0xf",
-                            "ptr": 15,
-                            "refptr": true,
-                            "size": 4,
-                            "type": "cmp",
-                            "type2_num": 0,
-                            "type_num": 268435471,
-                            "xrefs":
-                            [
-                                {
-                                    "addr": 4418,
-                                    "type": "CODE"
-                                }
-                            ]
-                        },
-                        {
-                            "bytes": "7f04",
-                            "disasm": "jg 0x1137",
-                            "esil": "sf,of,!,^,zf,!,&,?{,4407,rip,=,}",
-                            "fail": 4403,
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4425,
-                            "jump": 4407,
-                            "offset": 4401,
-                            "opcode": "jg 0x1137",
-                            "refptr": false,
-                            "size": 2,
-                            "type": "cjmp",
-                            "type2_num": 0,
-                            "type_num": 2147483649
-                        }
-                    ],
-                    "size": 6,
-                    "trace":
-                    {
-                        "count": 11,
-                        "times": 1
-                    }
-                },
-                {
-                    "jump": 4407,
-                    "offset": 4403,
-                    "ops":
-                    [
-                        {
-                            "bytes": "8345fc50",
-                            "disasm": "add dword [local_4h], 0x50",
-                            "esil": "80,0x4,rbp,-,+=[4],$o,of,=,$s,sf,=,$z,zf,=,$c31,cf,=,$p,pf,=",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4423,
-                            "offset": 4403,
-                            "opcode": "add dword [rbp - 4], 0x50",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "add",
-                            "type2_num": 0,
-                            "type_num": 17,
-                            "val": 80
-                        }
-                    ],
-                    "size": 4,
-                    "trace":
-                    {
-                        "count": 12,
-                        "times": 1
-                    }
-                },
-                {
-                    "jump": 4411,
-                    "offset": 4407,
-                    "ops":
-                    [
-                        {
-                            "bytes": "8345fc10",
-                            "disasm": "add dword [local_4h], 0x10",
-                            "esil": "16,0x4,rbp,-,+=[4],$o,of,=,$s,sf,=,$z,zf,=,$c31,cf,=,$p,pf,=",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4423,
-                            "offset": 4407,
-                            "opcode": "add dword [rbp - 4], 0x10",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "add",
-                            "type2_num": 0,
-                            "type_num": 17,
-                            "val": 16,
-                            "xrefs":
-                            [
-                                {
-                                    "addr": 4401,
-                                    "type": "CODE"
-                                }
-                            ]
-                        }
-                    ],
-                    "size": 4,
-                    "trace":
-                    {
-                        "count": 13,
-                        "times": 1
-                    }
-                },
-                {
-                    "fail": 4420,
-                    "jump": 4397,
-                    "offset": 4411,
-                    "ops":
-                    [
-                        {
-                            "bytes": "817dfc8f000000",
-                            "disasm": "cmp dword [local_4h], 0x8f",
-                            "esil": "143,0x4,rbp,-,[4],==,$z,zf,=,$b32,cf,=,$p,pf,=,$s,sf,=,$o,of,=",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4420,
-                            "offset": 4411,
-                            "opcode": "cmp dword [rbp - 4], 0x8f",
-                            "ptr": 143,
-                            "refptr": true,
-                            "size": 7,
-                            "type": "cmp",
-                            "type2_num": 0,
-                            "type_num": 268435471,
-                            "xrefs":
-                            [
-                                {
-                                    "addr": 4395,
-                                    "type": "CODE"
-                                }
-                            ]
-                        },
-                        {
-                            "bytes": "7ee9",
-                            "disasm": "jle 0x112d",
-                            "esil": "of,sf,^,zf,|,?{,4397,rip,=,}",
-                            "fail": 4420,
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4425,
-                            "jump": 4397,
-                            "offset": 4418,
-                            "opcode": "jle 0x112d",
-                            "refptr": false,
-                            "size": 2,
-                            "type": "cjmp",
-                            "type2_num": 0,
-                            "type_num": 2147483649
-                        }
-                    ],
-                    "size": 9,
-                    "trace":
-                    {
-                        "count": 14,
-                        "times": 1
-                    }
-                },
-                {
-                    "offset": 4420,
-                    "ops":
-                    [
-                        {
-                            "bytes": "b800000000",
-                            "disasm": "mov eax, 0",
-                            "esil": "0,eax,=,0xffffffff,rax,&=",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4422,
-                            "offset": 4420,
-                            "opcode": "mov eax, 0",
-                            "refptr": false,
-                            "size": 5,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9,
-                            "val": 0
-                        },
-                        {
-                            "bytes": "5d",
-                            "disasm": "pop rbp",
-                            "esil": "rsp,[8],rbp,=,8,rsp,+=",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4426,
-                            "offset": 4425,
-                            "opcode": "pop rbp",
-                            "refptr": false,
-                            "size": 1,
-                            "type": "pop",
-                            "type2_num": 0,
-                            "type_num": 14
-                        },
-                        {
-                            "bytes": "c3",
-                            "disasm": "ret",
-                            "esil": "rsp,[8],rip,=,8,rsp,+=",
-                            "family": "cpu",
-                            "fcn_addr": 4377,
-                            "fcn_last": 4426,
-                            "offset": 4426,
-                            "opcode": "ret",
-                            "refptr": false,
-                            "size": 1,
-                            "type": "ret",
-                            "type2_num": 0,
-                            "type_num": 5
-                        }
-                    ],
-                    "size": 7,
-                    "trace":
-                    {
-                        "count": 15,
-                        "times": 1
-                    }
-                }
-            ],
-            "name": "main",
-            "nargs": 2,
-            "ninstr": 15,
-            "nlocals": 3,
-            "offset": 4377,
-            "size": 50,
-            "stack": 8,
-            "type": "sym"
-        }
-    ],
-    "arch": "x86",
-    "archbits": 64,
-    "isj":
-    [
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.",
-            "name": "",
-            "ordinal": 1,
-            "paddr": 680,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 680
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._1",
-            "name": "",
-            "ordinal": 2,
-            "paddr": 708,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 708
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._2",
-            "name": "",
-            "ordinal": 3,
-            "paddr": 740,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 740
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._3",
-            "name": "",
-            "ordinal": 4,
-            "paddr": 776,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 776
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._4",
-            "name": "",
-            "ordinal": 5,
-            "paddr": 808,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 808
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._5",
-            "name": "",
-            "ordinal": 6,
-            "paddr": 952,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 952
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._6",
-            "name": "",
-            "ordinal": 7,
-            "paddr": 1078,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 1078
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._7",
-            "name": "",
-            "ordinal": 8,
-            "paddr": 1096,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 1096
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._8",
-            "name": "",
-            "ordinal": 9,
-            "paddr": 1128,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 1128
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._9",
-            "name": "",
-            "ordinal": 10,
-            "paddr": 4096,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 4096
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._10",
-            "name": "",
-            "ordinal": 11,
-            "paddr": 4128,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 4128
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._11",
-            "name": "",
-            "ordinal": 12,
-            "paddr": 4552,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 4552
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._12",
-            "name": "",
-            "ordinal": 13,
-            "paddr": 8192,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 8192
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._13",
-            "name": "",
-            "ordinal": 14,
-            "paddr": 8196,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 8196
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._14",
-            "name": "",
-            "ordinal": 15,
-            "paddr": 8240,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 8240
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._15",
-            "name": "",
-            "ordinal": 16,
-            "paddr": 11816,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 15912
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._16",
-            "name": "",
-            "ordinal": 17,
-            "paddr": 11824,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 15920
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._17",
-            "name": "",
-            "ordinal": 18,
-            "paddr": 11832,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 15928
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._18",
-            "name": "",
-            "ordinal": 19,
-            "paddr": 12248,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 16344
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._19",
-            "name": "",
-            "ordinal": 20,
-            "paddr": 12288,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 16384
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._20",
-            "name": "",
-            "ordinal": 21,
-            "paddr": 12312,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 16408
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._21",
-            "name": "",
-            "ordinal": 22,
-            "paddr": 12328,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 16424
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym._22",
-            "name": "",
-            "ordinal": 23,
-            "paddr": 0,
-            "size": 0,
-            "type": "SECT",
-            "vaddr": 0
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.init.c",
-            "name": "init.c",
-            "ordinal": 24,
-            "paddr": 0,
-            "size": 0,
-            "type": "FILE",
-            "vaddr": 0
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.crtstuff.c",
-            "name": "crtstuff.c",
-            "ordinal": 25,
-            "paddr": 0,
-            "size": 0,
-            "type": "FILE",
-            "vaddr": 0
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.deregister_tm_clones",
             "name": "deregister_tm_clones",
-            "ordinal": 26,
-            "paddr": 4176,
-            "size": 0,
-            "type": "FUNC",
-            "vaddr": 4176
+            "vaddr": 4176,
+            "paddr": 4176
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.register_tm_clones",
             "name": "register_tm_clones",
-            "ordinal": 27,
-            "paddr": 4224,
-            "size": 0,
-            "type": "FUNC",
-            "vaddr": 4224
+            "vaddr": 4224,
+            "paddr": 4224
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.__do_global_dtors_aux",
             "name": "__do_global_dtors_aux",
-            "ordinal": 28,
-            "paddr": 4288,
-            "size": 0,
-            "type": "FUNC",
-            "vaddr": 4288
+            "vaddr": 4288,
+            "paddr": 4288
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "obj.completed.7286",
             "name": "completed.7286",
-            "ordinal": 29,
-            "paddr": 12328,
-            "size": 1,
-            "type": "OBJ",
-            "vaddr": 16424
+            "vaddr": 16424,
+            "paddr": 12328
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "obj.__do_global_dtors_aux_fini_array_entry",
             "name": "__do_global_dtors_aux_fini_array_entry",
-            "ordinal": 30,
-            "paddr": 11824,
-            "size": 0,
-            "type": "OBJ",
-            "vaddr": 15920
+            "vaddr": 15920,
+            "paddr": 11824
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.frame_dummy",
             "name": "frame_dummy",
-            "ordinal": 31,
-            "paddr": 4368,
-            "size": 0,
-            "type": "FUNC",
-            "vaddr": 4368
+            "vaddr": 4368,
+            "paddr": 4368
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "obj.__frame_dummy_init_array_entry",
             "name": "__frame_dummy_init_array_entry",
-            "ordinal": 32,
-            "paddr": 11816,
-            "size": 0,
-            "type": "OBJ",
-            "vaddr": 15912
+            "vaddr": 15912,
+            "paddr": 11816
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.while_if.c",
-            "name": "while_if.c",
-            "ordinal": 33,
-            "paddr": 0,
-            "size": 0,
-            "type": "FILE",
-            "vaddr": 0
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.crtstuff.c",
-            "name": "crtstuff.c",
-            "ordinal": 34,
-            "paddr": 0,
-            "size": 0,
-            "type": "FILE",
-            "vaddr": 0
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "obj.__FRAME_END",
             "name": "__FRAME_END__",
-            "ordinal": 35,
-            "paddr": 8412,
-            "size": 0,
-            "type": "OBJ",
-            "vaddr": 8412
+            "vaddr": 8412,
+            "paddr": 8412
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "sym.",
-            "name": "",
-            "ordinal": 36,
-            "paddr": 0,
-            "size": 0,
-            "type": "FILE",
-            "vaddr": 0
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "loc.__init_array_end",
-            "name": "__init_array_end",
-            "ordinal": 37,
-            "paddr": 11824,
-            "size": 0,
-            "type": "NOTYPE",
-            "vaddr": 15920
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "obj._DYNAMIC",
             "name": "_DYNAMIC",
-            "ordinal": 38,
-            "paddr": 11832,
-            "size": 0,
-            "type": "OBJ",
-            "vaddr": 15928
+            "vaddr": 15928,
+            "paddr": 11832
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "loc.__init_array_start",
-            "name": "__init_array_start",
-            "ordinal": 39,
-            "paddr": 11816,
-            "size": 0,
-            "type": "NOTYPE",
-            "vaddr": 15912
-        },
-        {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "loc.__GNU_EH_FRAME_HDR",
             "name": "__GNU_EH_FRAME_HDR",
-            "ordinal": 40,
-            "paddr": 8196,
-            "size": 0,
-            "type": "NOTYPE",
-            "vaddr": 8196
+            "vaddr": 8196,
+            "paddr": 8196
         },
         {
-            "bind": "LOCAL",
-            "demname": "",
-            "flagname": "obj._GLOBAL_OFFSET_TABLE",
             "name": "_GLOBAL_OFFSET_TABLE_",
-            "ordinal": 41,
-            "paddr": 12288,
-            "size": 0,
-            "type": "OBJ",
-            "vaddr": 16384
+            "vaddr": 16384,
+            "paddr": 12288
         },
         {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "sym.__libc_csu_fini",
             "name": "__libc_csu_fini",
-            "ordinal": 42,
-            "paddr": 4544,
-            "size": 5,
-            "type": "FUNC",
-            "vaddr": 4544
+            "vaddr": 4544,
+            "paddr": 4544
         },
         {
-            "bind": "WEAK",
-            "demname": "",
-            "flagname": "loc.data_start",
             "name": "data_start",
-            "ordinal": 44,
-            "paddr": 12312,
-            "size": 0,
-            "type": "NOTYPE",
-            "vaddr": 16408
+            "vaddr": 16408,
+            "paddr": 12312
         },
         {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "loc._edata",
-            "name": "_edata",
-            "ordinal": 45,
-            "paddr": 12328,
-            "size": 0,
-            "type": "NOTYPE",
-            "vaddr": 16424
-        },
-        {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "sym._fini",
             "name": "_fini",
-            "ordinal": 46,
-            "paddr": 4552,
-            "size": 0,
-            "type": "FUNC",
-            "vaddr": 4552
+            "vaddr": 4552,
+            "paddr": 4552
         },
         {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "loc.__data_start",
-            "name": "__data_start",
-            "ordinal": 48,
-            "paddr": 12312,
-            "size": 0,
-            "type": "NOTYPE",
-            "vaddr": 16408
-        },
-        {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "obj.__dso_handle",
             "name": "__dso_handle",
-            "ordinal": 50,
-            "paddr": 12320,
-            "size": 0,
-            "type": "OBJ",
-            "vaddr": 16416
+            "vaddr": 16416,
+            "paddr": 12320
         },
         {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "obj._IO_stdin_used",
             "name": "_IO_stdin_used",
-            "ordinal": 51,
-            "paddr": 8192,
-            "size": 4,
-            "type": "OBJ",
-            "vaddr": 8192
+            "vaddr": 8192,
+            "paddr": 8192
         },
         {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "sym.__libc_csu_init",
             "name": "__libc_csu_init",
-            "ordinal": 52,
-            "paddr": 4432,
-            "size": 101,
-            "type": "FUNC",
-            "vaddr": 4432
+            "vaddr": 4432,
+            "paddr": 4432
         },
         {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "loc._end",
             "name": "_end",
-            "ordinal": 53,
-            "paddr": 16432,
-            "size": 0,
-            "type": "NOTYPE",
-            "vaddr": 16432
+            "vaddr": 16432,
+            "paddr": 16432
         },
         {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "sym._start",
             "name": "_start",
-            "ordinal": 54,
-            "paddr": 4128,
-            "size": 47,
-            "type": "FUNC",
-            "vaddr": 4128
+            "vaddr": 4128,
+            "paddr": 4128
         },
         {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "loc.__bss_start",
-            "name": "__bss_start",
-            "ordinal": 55,
-            "paddr": 12328,
-            "size": 0,
-            "type": "NOTYPE",
-            "vaddr": 16424
-        },
-        {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "sym.main",
             "name": "main",
-            "ordinal": 56,
-            "paddr": 4377,
-            "size": 50,
-            "type": "FUNC",
-            "vaddr": 4377
+            "vaddr": 4377,
+            "paddr": 4377
         },
         {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "obj.__TMC_END",
-            "name": "__TMC_END__",
-            "ordinal": 57,
-            "paddr": 12328,
-            "size": 0,
-            "type": "OBJ",
-            "vaddr": 16424
-        },
-        {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "sym._init",
             "name": "_init",
-            "ordinal": 60,
-            "paddr": 4096,
-            "size": 0,
-            "type": "FUNC",
-            "vaddr": 4096
+            "vaddr": 4096,
+            "paddr": 4096
         },
         {
-            "bind": "WEAK",
-            "demname": "",
-            "flagname": "loc.imp._ITM_deregisterTMCloneTable",
-            "name": "imp._ITM_deregisterTMCloneTable",
-            "ordinal": 1,
-            "paddr": 0,
-            "size": 16,
-            "type": "NOTYPE",
-            "vaddr": 0
-        },
-        {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "sym.imp.__libc_start_main",
             "name": "imp.__libc_start_main",
-            "ordinal": 2,
-            "paddr": 0,
-            "size": 16,
-            "type": "FUNC",
-            "vaddr": 0
-        },
-        {
-            "bind": "WEAK",
-            "demname": "",
-            "flagname": "loc.imp.__gmon_start",
-            "name": "imp.__gmon_start__",
-            "ordinal": 3,
-            "paddr": 0,
-            "size": 16,
-            "type": "NOTYPE",
-            "vaddr": 0
-        },
-        {
-            "bind": "WEAK",
-            "demname": "",
-            "flagname": "loc.imp._ITM_registerTMCloneTable",
-            "name": "imp._ITM_registerTMCloneTable",
-            "ordinal": 4,
-            "paddr": 0,
-            "size": 16,
-            "type": "NOTYPE",
-            "vaddr": 0
-        },
-        {
-            "bind": "WEAK",
-            "demname": "",
-            "flagname": "sym.imp.__cxa_finalize",
-            "name": "imp.__cxa_finalize",
-            "ordinal": 5,
-            "paddr": 0,
-            "size": 16,
-            "type": "FUNC",
-            "vaddr": 0
-        },
-        {
-            "bind": "WEAK",
-            "demname": "",
-            "flagname": "loc.imp._ITM_deregisterTMCloneTable",
-            "name": "imp._ITM_deregisterTMCloneTable",
-            "ordinal": 1,
-            "paddr": 0,
-            "size": 16,
-            "type": "NOTYPE",
-            "vaddr": 0
-        },
-        {
-            "bind": "GLOBAL",
-            "demname": "",
-            "flagname": "sym.imp.__libc_start_main",
-            "name": "imp.__libc_start_main",
-            "ordinal": 2,
-            "paddr": 0,
-            "size": 16,
-            "type": "FUNC",
-            "vaddr": 0
-        },
-        {
-            "bind": "WEAK",
-            "demname": "",
-            "flagname": "loc.imp.__gmon_start",
-            "name": "imp.__gmon_start__",
-            "ordinal": 3,
-            "paddr": 0,
-            "size": 16,
-            "type": "NOTYPE",
-            "vaddr": 0
-        },
-        {
-            "bind": "WEAK",
-            "demname": "",
-            "flagname": "loc.imp._ITM_registerTMCloneTable",
-            "name": "imp._ITM_registerTMCloneTable",
-            "ordinal": 4,
-            "paddr": 0,
-            "size": 16,
-            "type": "NOTYPE",
-            "vaddr": 0
-        },
-        {
-            "bind": "WEAK",
-            "demname": "",
-            "flagname": "sym.imp.__cxa_finalize",
-            "name": "imp.__cxa_finalize",
-            "ordinal": 5,
-            "paddr": 0,
-            "size": 16,
-            "type": "FUNC",
-            "vaddr": 0
+            "vaddr": 0,
+            "paddr": 0
         }
     ],
-    "izj":
-    [],
-    "name": "issue_1534265045482"
+    "variables": [
+        {
+            "name": "local_20h",
+            "type": "char **",
+            "arg": false,
+            "stack": -32
+        },
+        {
+            "name": "local_14h",
+            "type": "int",
+            "arg": false,
+            "stack": -20
+        },
+        {
+            "name": "local_4h",
+            "type": "signed int",
+            "arg": false,
+            "stack": -4
+        },
+        {
+            "name": "argc",
+            "type": "int",
+            "arg": true,
+            "reg": "rdi"
+        },
+        {
+            "name": "argv",
+            "type": "char **",
+            "arg": true,
+            "reg": "rsi"
+        }
+    ],
+    "functions": [
+        {
+            "offset": 4096,
+            "name": "sym._init",
+            "calltype": "amd64",
+            "nargs": 0
+        },
+        {
+            "offset": 4128,
+            "name": "entry0",
+            "calltype": "amd64",
+            "nargs": 1
+        },
+        {
+            "offset": 4176,
+            "name": "sym.deregister_tm_clones",
+            "calltype": "amd64",
+            "nargs": 0
+        },
+        {
+            "offset": 4224,
+            "name": "sym.register_tm_clones",
+            "calltype": "amd64",
+            "nargs": 0
+        },
+        {
+            "offset": 4288,
+            "name": "sym.__do_global_dtors_aux",
+            "calltype": "amd64",
+            "nargs": 0
+        },
+        {
+            "offset": 4368,
+            "name": "entry1.init",
+            "calltype": "amd64",
+            "nargs": 0
+        },
+        {
+            "offset": 4377,
+            "name": "main",
+            "calltype": "amd64",
+            "nargs": 2
+        },
+        {
+            "offset": 4432,
+            "name": "sym.__libc_csu_init",
+            "calltype": "amd64",
+            "nargs": 3
+        },
+        {
+            "offset": 4544,
+            "name": "sym.__libc_csu_fini",
+            "calltype": "amd64",
+            "nargs": 0
+        },
+        {
+            "offset": 4552,
+            "name": "sym._fini",
+            "calltype": "amd64",
+            "nargs": 0
+        }
+    ]
 }

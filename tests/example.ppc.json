@@ -1,1432 +1,528 @@
 {
-    "afvj":
-    {
-        "reg":
-        [],
-        "stack":
-        []
-    },
-    "agj":
-    [
-        {
-            "blocks":
-            [
-                {
-                    "jump": 2808,
-                    "offset": 2792,
-                    "ops":
-                    [
-                        {
-                            "bytes": "38000000",
-                            "esil": "0x0,r0,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "flags":
-                            [
-                                "boot"
-                            ],
-                            "offset": 2792,
-                            "opcode": "li r0, 0",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c9f42a6",
-                            "esil": "pvr,r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2796,
-                            "opcode": "mfpvr r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "3ca00000",
-                            "esil": "0x00000,r5,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2800,
-                            "opcode": "lis r5, 0",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "60a50a48",
-                            "esil": "0xa48,r5,|,r5,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2804,
-                            "opcode": "ori r5, r5, 0xa48",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "or",
-                            "type2_num": 0,
-                            "type_num": 26
-                        }
-                    ],
-                    "size": 16
-                },
-                {
-                    "fail": 2820,
-                    "jump": 2840,
-                    "offset": 2808,
-                    "ops":
-                    [
-                        {
-                            "bytes": "e8c50000",
-                            "esil": "0,r5,+,[8],r6,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2808,
-                            "opcode": "ld r6, 0(r5)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32,
-                            "xrefs":
-                            [
-                                {
-                                    "addr": 2832,
-                                    "type": "JMP"
-                                }
-                            ]
-                        },
-                        {
-                            "bytes": "7c262000",
-                            "esil": "r4,r6,-,0xff,&,cr0,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2812,
-                            "opcode": "cmpd r6, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "cmp",
-                            "type2_num": 0,
-                            "type_num": 15
-                        },
-                        {
-                            "bytes": "41c20018",
-                            "esil": "0,cr0,==,?{,0xb18,pc,=,},",
-                            "fail": 2820,
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "jump": 2840,
-                            "offset": 2816,
-                            "opcode": "beq- 0xb18",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "cjmp",
-                            "type2_num": 0,
-                            "type_num": 2147483649
-                        }
-                    ],
-                    "size": 12
-                },
-                {
-                    "fail": 2828,
-                    "jump": 2836,
-                    "offset": 2820,
-                    "ops":
-                    [
-                        {
-                            "bytes": "2c260000",
-                            "esil": "0x0,r6,-,0xff,&,cr0,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2820,
-                            "opcode": "cmpdi r6, 0",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "cmp",
-                            "type2_num": 0,
-                            "type_num": 15
-                        },
-                        {
-                            "bytes": "41c2000c",
-                            "esil": "0,cr0,==,?{,0xb14,pc,=,},",
-                            "fail": 2828,
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "jump": 2836,
-                            "offset": 2824,
-                            "opcode": "beq- 0xb14",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "cjmp",
-                            "type2_num": 0,
-                            "type_num": 2147483649
-                        }
-                    ],
-                    "size": 8
-                },
-                {
-                    "jump": 2808,
-                    "offset": 2828,
-                    "ops":
-                    [
-                        {
-                            "bytes": "38a50010",
-                            "esil": "0x10,r5,+,r5,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2828,
-                            "opcode": "addi r5, r5, 0x10",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "add",
-                            "type2_num": 0,
-                            "type_num": 17
-                        },
-                        {
-                            "bytes": "4bffffe8",
-                            "esil": "0xaf8,pc,=",
-                            "fail": 2836,
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "jump": 2808,
-                            "offset": 2832,
-                            "opcode": "b 0xaf8",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "jmp",
-                            "type2_num": 0,
-                            "type_num": 1
-                        }
-                    ],
-                    "size": 8
-                },
-                {
-                    "jump": 2840,
-                    "offset": 2836,
-                    "ops":
-                    [
-                        {
-                            "bytes": "38a5fff0",
-                            "esil": "0xfffffffffffffff0,r5,+,r5,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2836,
-                            "opcode": "addi r5, r5, -0x10",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "add",
-                            "type2_num": 0,
-                            "type_num": 17
-                        }
-                    ],
-                    "size": 4
-                },
-                {
-                    "jump": 3124,
-                    "offset": 2840,
-                    "ops":
-                    [
-                        {
-                            "bytes": "e8600ad0",
-                            "esil": "2768,r0,+,[8],r3,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2840,
-                            "opcode": "ld r3, 0xad0(0)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c7e4ba6",
-                            "esil": "r3,spr_318,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2844,
-                            "opcode": "mtspr 0x13e, r3",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2848,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c0003e4",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2852,
-                            "opcode": "slbia",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8650008",
-                            "esil": "8,r5,+,[8],r3,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2856,
-                            "opcode": "ld r3, 8(r5)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "e8830008",
-                            "esil": "8,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2860,
-                            "opcode": "ld r4, 8(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2864,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c91fba6",
-                            "esil": "r4,hid1,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2868,
-                            "opcode": "mtspr 0x3f1, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2872,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2876,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8830018",
-                            "esil": "24,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2880,
-                            "opcode": "ld r4, 0x18(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2884,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c94fba6",
-                            "esil": "r4,hid4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2888,
-                            "opcode": "mtspr 0x3f4, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2892,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2896,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8830010",
-                            "esil": "16,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2900,
-                            "opcode": "ld r4, 0x10(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2904,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c91fba6",
-                            "esil": "r4,hid1,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2908,
-                            "opcode": "mtspr 0x3f1, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2912,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2916,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8830020",
-                            "esil": "32,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2920,
-                            "opcode": "ld r4, 0x20(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2924,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c94fba6",
-                            "esil": "r4,hid4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2928,
-                            "opcode": "mtspr 0x3f4, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2932,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2936,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8830008",
-                            "esil": "8,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2940,
-                            "opcode": "ld r4, 8(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2944,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c91fba6",
-                            "esil": "r4,hid1,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2948,
-                            "opcode": "mtspr 0x3f1, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2952,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2956,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8830018",
-                            "esil": "24,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2960,
-                            "opcode": "ld r4, 0x18(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2964,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c94fba6",
-                            "esil": "r4,hid4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2968,
-                            "opcode": "mtspr 0x3f4, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2972,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2976,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8830000",
-                            "esil": "0,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2980,
-                            "opcode": "ld r4, 0(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2984,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c90fba6",
-                            "esil": "r4,hid0,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2988,
-                            "opcode": "mtspr 0x3f0, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2992,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 2996,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8830028",
-                            "esil": "40,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3000,
-                            "opcode": "ld r4, 0x28(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3004,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c96fba6",
-                            "esil": "r4,hid5,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3008,
-                            "opcode": "mtspr 0x3f6, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3012,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3016,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8830030",
-                            "esil": "48,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3020,
-                            "opcode": "ld r4, 0x30(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3024,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c99fba6",
-                            "esil": "r4,hid6,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3028,
-                            "opcode": "mtspr 0x3f9, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3032,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3036,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8830038",
-                            "esil": "56,r3,+,[8],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3040,
-                            "opcode": "ld r4, 0x38(r3)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3044,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c9afba6",
-                            "esil": "r4,dccr,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3048,
-                            "opcode": "mtdccr r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "7c2004ac",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3052,
-                            "opcode": "lwsync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3056,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "80800ad8",
-                            "esil": "2776,r0,+,[4],r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3060,
-                            "opcode": "lwz r4, 0xad8(0)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c99e3a6",
-                            "esil": "r4,spr_921,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3064,
-                            "opcode": "mtspr 0x399, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3068,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "38800000",
-                            "esil": "0x0,r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3072,
-                            "opcode": "li r4, 0",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3076,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "7c9f4ba6",
-                            "esil": "r4,spr_319,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3080,
-                            "opcode": "mtspr 0x13f, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "4c00012c",
-                            "esil": ",",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3084,
-                            "opcode": "isync",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "nop",
-                            "type2_num": 0,
-                            "type_num": 8
-                        },
-                        {
-                            "bytes": "e8600ac8",
-                            "esil": "2760,r0,+,[8],r3,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3088,
-                            "opcode": "ld r3, 0xac8(0)",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "load",
-                            "type2_num": 0,
-                            "type_num": 32
-                        },
-                        {
-                            "bytes": "7c600164",
-                            "esil": "r3,msr,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3092,
-                            "opcode": "mtmsrd r3",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "3c60080c",
-                            "esil": "0x80c0000,r3,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3096,
-                            "opcode": "lis r3, 0x80c",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "60636e80",
-                            "esil": "0x6e80,r3,|,r3,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3100,
-                            "opcode": "ori r3, r3, 0x6e80",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "or",
-                            "type2_num": 0,
-                            "type_num": 26
-                        },
-                        {
-                            "bytes": "3c80080c",
-                            "esil": "0x80c0000,r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3104,
-                            "opcode": "lis r4, 0x80c",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "6084bd80",
-                            "esil": "0xbd80,r4,|,r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3108,
-                            "opcode": "ori r4, r4, 0xbd80",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "or",
-                            "type2_num": 0,
-                            "type_num": 26
-                        },
-                        {
-                            "bytes": "7c832050",
-                            "esil": "r3,r4,-,r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3112,
-                            "opcode": "subf r4, r3, r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "sub",
-                            "type2_num": 0,
-                            "type_num": 18
-                        },
-                        {
-                            "bytes": "7884c9c2",
-                            "esil": "0x39,r4,<<<,0x1ffffffffffffff,&,r4,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3116,
-                            "opcode": "rldicl r4, r4, 0x39, 7",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "rol",
-                            "type2_num": 0,
-                            "type_num": 36
-                        },
-                        {
-                            "bytes": "7c8903a6",
-                            "esil": "r4,ctr,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3120,
-                            "opcode": "mtctr r4",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        }
-                    ],
-                    "size": 284
-                },
-                {
-                    "fail": 3136,
-                    "jump": 3124,
-                    "offset": 3124,
-                    "ops":
-                    [
-                        {
-                            "bytes": "7c001fec",
-                            "esil": "r0,r3,=[128]",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3124,
-                            "opcode": "dcbz 0, r3",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "store",
-                            "type2_num": 0,
-                            "type_num": 31
-                        },
-                        {
-                            "bytes": "38630080",
-                            "esil": "0x80,r3,+,r3,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3128,
-                            "opcode": "addi r3, r3, 0x80",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "add",
-                            "type2_num": 0,
-                            "type_num": 17
-                        },
-                        {
-                            "bytes": "4200fff8",
-                            "esil": "1,ctr,-=,ctr,?{,0xc34,pc,=,}",
-                            "fail": 3136,
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "jump": 3124,
-                            "offset": 3132,
-                            "opcode": "bdnz 0xc34",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "cjmp",
-                            "type2_num": 0,
-                            "type_num": 2147483649
-                        }
-                    ],
-                    "size": 12
-                },
-                {
-                    "offset": 3136,
-                    "ops":
-                    [
-                        {
-                            "bytes": "3c200bff",
-                            "esil": "0xbff0000,r1,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3136,
-                            "opcode": "lis r1, 0xbff",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "6021ff80",
-                            "esil": "0xff80,r1,|,r1,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3140,
-                            "opcode": "ori r1, r1, 0xff80",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "or",
-                            "type2_num": 0,
-                            "type_num": 26
-                        },
-                        {
-                            "bytes": "3c40080c",
-                            "esil": "0x80c0000,r2,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3144,
-                            "opcode": "lis r2, 0x80c",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "6042dde0",
-                            "esil": "0xdde0,r2,|,r2,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3148,
-                            "opcode": "ori r2, r2, 0xdde0",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "or",
-                            "type2_num": 0,
-                            "type_num": 26
-                        },
-                        {
-                            "bytes": "3c600800",
-                            "esil": "0x8000000,r3,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3152,
-                            "opcode": "lis r3, 0x800",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "60630000",
-                            "esil": "0x0,r3,|,r3,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3156,
-                            "opcode": "ori r3, r3, 0",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "or",
-                            "type2_num": 0,
-                            "type_num": 26
-                        },
-                        {
-                            "bytes": "7c6803a6",
-                            "esil": "r3,lr,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3160,
-                            "opcode": "mtlr r3",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "mov",
-                            "type2_num": 0,
-                            "type_num": 9
-                        },
-                        {
-                            "bytes": "4e800021",
-                            "esil": "lr,pc,=",
-                            "family": "cpu",
-                            "fcn_addr": 2792,
-                            "fcn_last": 3164,
-                            "offset": 3164,
-                            "opcode": "blrl",
-                            "refptr": false,
-                            "size": 4,
-                            "type": "ret",
-                            "type2_num": 0,
-                            "type_num": 5
-                        }
-                    ],
-                    "size": 32
-                }
-            ],
-            "name": "boot",
-            "nargs": 0,
-            "ninstr": 94,
-            "nlocals": 0,
-            "offset": 2792,
-            "size": 376,
-            "stack": 0,
-            "type": "fcn"
-        }
-    ],
+    "name": "example.elf",
     "arch": "ppc",
-    "isj":
-    [],
-    "izj":
-    [],
-    "name": "example.elf"
+    "graph": {
+        "name": "boot",
+        "blocks": [
+            {
+                "jump": 2808,
+                "ops": [
+                    {
+                        "offset": 2792,
+                        "opcode": "li r0, 0",
+                        "disasm": "li r0, 0"
+                    },
+                    {
+                        "offset": 2796,
+                        "opcode": "mfpvr r4",
+                        "disasm": "mfpvr r4"
+                    },
+                    {
+                        "offset": 2800,
+                        "opcode": "lis r5, 0",
+                        "disasm": "lis r5, 0"
+                    },
+                    {
+                        "offset": 2804,
+                        "opcode": "ori r5, r5, 0xa48",
+                        "disasm": "ori r5, r5, 0xa48"
+                    }
+                ]
+            },
+            {
+                "jump": 2840,
+                "ops": [
+                    {
+                        "offset": 2808,
+                        "opcode": "ld r6, 0(r5)",
+                        "disasm": "ld r6, 0(r5)",
+                        "xrefs": [
+                            {
+                                "addr": 2832,
+                                "type": "JMP"
+                            }
+                        ]
+                    },
+                    {
+                        "offset": 2812,
+                        "opcode": "cmpd r6, r4",
+                        "disasm": "cmpd r6, r4"
+                    },
+                    {
+                        "offset": 2816,
+                        "opcode": "beq- 0xb18",
+                        "disasm": "beq- 0xb18",
+                        "jump": 2840
+                    }
+                ]
+            },
+            {
+                "jump": 2836,
+                "ops": [
+                    {
+                        "offset": 2820,
+                        "opcode": "cmpdi r6, 0",
+                        "disasm": "cmpdi r6, 0"
+                    },
+                    {
+                        "offset": 2824,
+                        "opcode": "beq- 0xb14",
+                        "disasm": "beq- 0xb14",
+                        "jump": 2836
+                    }
+                ]
+            },
+            {
+                "jump": 2808,
+                "ops": [
+                    {
+                        "offset": 2828,
+                        "opcode": "addi r5, r5, 0x10",
+                        "disasm": "addi r5, r5, 0x10"
+                    },
+                    {
+                        "offset": 2832,
+                        "opcode": "b 0xaf8",
+                        "disasm": "b 0xaf8",
+                        "jump": 2808
+                    }
+                ]
+            },
+            {
+                "jump": 2840,
+                "ops": [
+                    {
+                        "offset": 2836,
+                        "opcode": "addi r5, r5, -0x10",
+                        "disasm": "addi r5, r5, -0x10"
+                    }
+                ]
+            },
+            {
+                "jump": 3124,
+                "ops": [
+                    {
+                        "offset": 2840,
+                        "opcode": "ld r3, 0xad0(0)",
+                        "disasm": "ld r3, 0xad0(0)"
+                    },
+                    {
+                        "offset": 2844,
+                        "opcode": "mtspr 0x13e, r3",
+                        "disasm": "mtspr 0x13e, r3"
+                    },
+                    {
+                        "offset": 2848,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 2852,
+                        "opcode": "slbia",
+                        "disasm": "slbia"
+                    },
+                    {
+                        "offset": 2856,
+                        "opcode": "ld r3, 8(r5)",
+                        "disasm": "ld r3, 8(r5)"
+                    },
+                    {
+                        "offset": 2860,
+                        "opcode": "ld r4, 8(r3)",
+                        "disasm": "ld r4, 8(r3)"
+                    },
+                    {
+                        "offset": 2864,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2868,
+                        "opcode": "mtspr 0x3f1, r4",
+                        "disasm": "mtspr 0x3f1, r4"
+                    },
+                    {
+                        "offset": 2872,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2876,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 2880,
+                        "opcode": "ld r4, 0x18(r3)",
+                        "disasm": "ld r4, 0x18(r3)"
+                    },
+                    {
+                        "offset": 2884,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2888,
+                        "opcode": "mtspr 0x3f4, r4",
+                        "disasm": "mtspr 0x3f4, r4"
+                    },
+                    {
+                        "offset": 2892,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2896,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 2900,
+                        "opcode": "ld r4, 0x10(r3)",
+                        "disasm": "ld r4, 0x10(r3)"
+                    },
+                    {
+                        "offset": 2904,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2908,
+                        "opcode": "mtspr 0x3f1, r4",
+                        "disasm": "mtspr 0x3f1, r4"
+                    },
+                    {
+                        "offset": 2912,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2916,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 2920,
+                        "opcode": "ld r4, 0x20(r3)",
+                        "disasm": "ld r4, 0x20(r3)"
+                    },
+                    {
+                        "offset": 2924,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2928,
+                        "opcode": "mtspr 0x3f4, r4",
+                        "disasm": "mtspr 0x3f4, r4"
+                    },
+                    {
+                        "offset": 2932,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2936,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 2940,
+                        "opcode": "ld r4, 8(r3)",
+                        "disasm": "ld r4, 8(r3)"
+                    },
+                    {
+                        "offset": 2944,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2948,
+                        "opcode": "mtspr 0x3f1, r4",
+                        "disasm": "mtspr 0x3f1, r4"
+                    },
+                    {
+                        "offset": 2952,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2956,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 2960,
+                        "opcode": "ld r4, 0x18(r3)",
+                        "disasm": "ld r4, 0x18(r3)"
+                    },
+                    {
+                        "offset": 2964,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2968,
+                        "opcode": "mtspr 0x3f4, r4",
+                        "disasm": "mtspr 0x3f4, r4"
+                    },
+                    {
+                        "offset": 2972,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2976,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 2980,
+                        "opcode": "ld r4, 0(r3)",
+                        "disasm": "ld r4, 0(r3)"
+                    },
+                    {
+                        "offset": 2984,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2988,
+                        "opcode": "mtspr 0x3f0, r4",
+                        "disasm": "mtspr 0x3f0, r4"
+                    },
+                    {
+                        "offset": 2992,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 2996,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 3000,
+                        "opcode": "ld r4, 0x28(r3)",
+                        "disasm": "ld r4, 0x28(r3)"
+                    },
+                    {
+                        "offset": 3004,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 3008,
+                        "opcode": "mtspr 0x3f6, r4",
+                        "disasm": "mtspr 0x3f6, r4"
+                    },
+                    {
+                        "offset": 3012,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 3016,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 3020,
+                        "opcode": "ld r4, 0x30(r3)",
+                        "disasm": "ld r4, 0x30(r3)"
+                    },
+                    {
+                        "offset": 3024,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 3028,
+                        "opcode": "mtspr 0x3f9, r4",
+                        "disasm": "mtspr 0x3f9, r4"
+                    },
+                    {
+                        "offset": 3032,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 3036,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 3040,
+                        "opcode": "ld r4, 0x38(r3)",
+                        "disasm": "ld r4, 0x38(r3)"
+                    },
+                    {
+                        "offset": 3044,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 3048,
+                        "opcode": "mtdccr r4",
+                        "disasm": "mtdccr r4"
+                    },
+                    {
+                        "offset": 3052,
+                        "opcode": "lwsync",
+                        "disasm": "lwsync"
+                    },
+                    {
+                        "offset": 3056,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 3060,
+                        "opcode": "lwz r4, 0xad8(0)",
+                        "disasm": "lwz r4, 0xad8(0)"
+                    },
+                    {
+                        "offset": 3064,
+                        "opcode": "mtspr 0x399, r4",
+                        "disasm": "mtspr 0x399, r4"
+                    },
+                    {
+                        "offset": 3068,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 3072,
+                        "opcode": "li r4, 0",
+                        "disasm": "li r4, 0"
+                    },
+                    {
+                        "offset": 3076,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 3080,
+                        "opcode": "mtspr 0x13f, r4",
+                        "disasm": "mtspr 0x13f, r4"
+                    },
+                    {
+                        "offset": 3084,
+                        "opcode": "isync",
+                        "disasm": "isync"
+                    },
+                    {
+                        "offset": 3088,
+                        "opcode": "ld r3, 0xac8(0)",
+                        "disasm": "ld r3, 0xac8(0)"
+                    },
+                    {
+                        "offset": 3092,
+                        "opcode": "mtmsrd r3",
+                        "disasm": "mtmsrd r3"
+                    },
+                    {
+                        "offset": 3096,
+                        "opcode": "lis r3, 0x80c",
+                        "disasm": "lis r3, 0x80c"
+                    },
+                    {
+                        "offset": 3100,
+                        "opcode": "ori r3, r3, 0x6e80",
+                        "disasm": "ori r3, r3, 0x6e80"
+                    },
+                    {
+                        "offset": 3104,
+                        "opcode": "lis r4, 0x80c",
+                        "disasm": "lis r4, 0x80c"
+                    },
+                    {
+                        "offset": 3108,
+                        "opcode": "ori r4, r4, 0xbd80",
+                        "disasm": "ori r4, r4, 0xbd80"
+                    },
+                    {
+                        "offset": 3112,
+                        "opcode": "subf r4, r3, r4",
+                        "disasm": "subf r4, r3, r4"
+                    },
+                    {
+                        "offset": 3116,
+                        "opcode": "rldicl r4, r4, 0x39, 7",
+                        "disasm": "rldicl r4, r4, 0x39, 7"
+                    },
+                    {
+                        "offset": 3120,
+                        "opcode": "mtctr r4",
+                        "disasm": "mtctr r4"
+                    }
+                ]
+            },
+            {
+                "jump": 3124,
+                "ops": [
+                    {
+                        "offset": 3124,
+                        "opcode": "dcbz 0, r3",
+                        "disasm": "dcbz 0, r3"
+                    },
+                    {
+                        "offset": 3128,
+                        "opcode": "addi r3, r3, 0x80",
+                        "disasm": "addi r3, r3, 0x80"
+                    },
+                    {
+                        "offset": 3132,
+                        "opcode": "bdnz 0xc34",
+                        "disasm": "bdnz 0xc34",
+                        "jump": 3124
+                    }
+                ]
+            },
+            {
+                "ops": [
+                    {
+                        "offset": 3136,
+                        "opcode": "lis r1, 0xbff",
+                        "disasm": "lis r1, 0xbff"
+                    },
+                    {
+                        "offset": 3140,
+                        "opcode": "ori r1, r1, 0xff80",
+                        "disasm": "ori r1, r1, 0xff80"
+                    },
+                    {
+                        "offset": 3144,
+                        "opcode": "lis r2, 0x80c",
+                        "disasm": "lis r2, 0x80c"
+                    },
+                    {
+                        "offset": 3148,
+                        "opcode": "ori r2, r2, 0xdde0",
+                        "disasm": "ori r2, r2, 0xdde0"
+                    },
+                    {
+                        "offset": 3152,
+                        "opcode": "lis r3, 0x800",
+                        "disasm": "lis r3, 0x800"
+                    },
+                    {
+                        "offset": 3156,
+                        "opcode": "ori r3, r3, 0",
+                        "disasm": "ori r3, r3, 0"
+                    },
+                    {
+                        "offset": 3160,
+                        "opcode": "mtlr r3",
+                        "disasm": "mtlr r3"
+                    },
+                    {
+                        "offset": 3164,
+                        "opcode": "blrl",
+                        "disasm": "blrl"
+                    }
+                ]
+            }
+        ]
+    }
 }
